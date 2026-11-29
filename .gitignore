@@ -1,0 +1,12 @@
+build/
+shots_raw/
+*.ppm
+*.user
+.vs/
+out/
+
+# Word 打开文档时生成的临时锁文件
+~$*
+
+# 第三方库源码，按 README 第 2 节自行下载
+external/
